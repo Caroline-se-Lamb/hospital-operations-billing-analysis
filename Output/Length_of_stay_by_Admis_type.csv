@@ -1,0 +1,4 @@
+Admission Type,patient_count,avg_stay_len
+Emergency,18269,15.595051726969183
+Elective,18655,15.52532833020638
+Urgent,18576,15.407999569336779

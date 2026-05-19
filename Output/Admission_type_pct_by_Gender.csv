@@ -1,0 +1,7 @@
+Gender,Admission Type,patient_count,pct_within_gender
+Female,Elective,9374,33.80942076029719
+Female,Emergency,9244,33.34054677919642
+Female,Urgent,9108,32.850032460506384
+Male,Urgent,9468,34.08943616331821
+Male,Elective,9281,33.41614459566501
+Male,Emergency,9025,32.49441924101678
